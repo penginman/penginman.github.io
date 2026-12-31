@@ -1,0 +1,1 @@
+(function(){"use strict";var e,t=["dark","white","light","classic"];try{e=window.localStorage.getItem("cactus-color-scheme"),e&&t.indexOf(e)!==-1&&document.documentElement.setAttribute("data-cactus-theme",e)}catch{}})()
